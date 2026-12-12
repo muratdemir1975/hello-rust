@@ -8,6 +8,7 @@ mod karakterlerVeString;
 mod sayi_tahmin_oyunu;
 mod fonksiyonlar;
 mod traits;
+mod lcm;
 
 use std::mem;
 use veriyapilari::{Point1, Line1};
@@ -200,11 +201,6 @@ fn main() {
     // let m=a>=b;
     // println!("m: {:?}", m);
 
-    let a=123;
-    let b="Merhaba".to_string();
-
-    println!("a: {}",a.format());
-    println!("b: {}",b.format());
     
     // print_item(a);
     // print_item(b);
@@ -212,6 +208,8 @@ fn main() {
     // print_item2(&a);
     // print_item2(&b);
 
-    traits1();
+    //traits1();
+
+    lcm::owership();
 
 }
